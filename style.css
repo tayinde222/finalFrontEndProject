@@ -1,0 +1,488 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Nav */
+
+.navOverCont{
+    display: flex;
+    /* border: 2px solid red; */
+    justify-content: space-around;
+    background-color:#040929;
+   padding-inline: 90px;
+    height: 90px;
+   
+    
+}
+
+.innerNavOne {
+    display: flex;
+    
+    
+}
+
+.innerNavTwo{
+    display: flex;
+     gap: 40px;
+    padding-top: 30px;
+    position: relative;
+}
+
+.innerNavThree{
+    display: flex;
+    /* position: relative; */
+}
+
+.navImg{
+ width: 100px;
+}
+
+.navImgWord{
+   color: white;
+    padding-top: 26px;
+    position: relative;
+    right: 23px;
+}
+.navFancyWord{
+    border: 1px solid red;
+    color: white;
+    height: 30px;
+    padding: 6px 15px;
+    margin-bottom: 30px;
+    background-color: red;
+    border-radius: 5px;
+      
+}
+
+.navIcon{
+   /* border: 1px solid black;  */
+   height: 30px;
+   width: 5px;
+   text-align: center;
+   padding-top: 5px;
+   color: white;
+}
+
+/* Main Banner */
+
+
+
+.firstBannerCont{
+    display: flex;
+    justify-content: space-around;
+    padding-inline: 90px;
+    padding-top: 40px;
+    height: 100vh;
+    background-color: #040929;
+    position: relative;
+    z-index: 0;
+
+}
+
+.wordBannerCont{
+   
+}
+
+.wordBannerCont > h1{
+    font-family: sans-serif;
+    font-weight: 900;
+    font-size: xx-large;
+}
+
+.imgUnderBannerWord{
+    display: flex;
+
+   
+}
+
+
+.imgUnderBannerWord > img {
+  border-radius: 100%;
+  width: 25px;
+    
+}
+
+.cafeuWordCont{
+     background-image: url(./images/transpap.png);
+     background-size: contain;
+     border: 2px solid black;
+     display: inline-block;
+     height: 30px;
+     width: 110px;
+     padding-top: 10px;
+     padding-inline: 20px;
+     color: red;
+     font-style: italic;
+
+}
+
+.bannerImgRevCont{
+    display: flex;
+    gap: 1rem;
+}
+
+.bannerOrderCont{
+    display: flex;
+    border: 1px white solid;
+    justify-content: space-between;
+    width: 180px;
+    height: 40px;
+}
+.imgUnderReviewCont{
+    display: flex;
+    gap: 16px;
+    
+}
+.bannerReviewCont{
+    display: flex;
+    gap: 8px;
+}
+
+.mainFancyImg > img{
+    width: 400px;
+    border: 2px dashed gray;
+    border-radius: 100%;
+    padding: 40px;
+    position: relative;
+    bottom: 100px;
+    /* margin-bottom: 80px; */
+}
+
+.mainFancyImgUpOne{
+    position: relative;
+    top: 90px;
+    right: 40px;
+    z-index: 2;
+}
+
+.mainFancyImgUpTwo{
+    position: relative;
+    top:20px;
+    left: 260px;
+    z-index: 2;
+}
+
+.mainFancyImgDownOne{
+   position: relative; 
+   bottom: 230px;
+   right: 30px;
+   z-index: 2;
+
+}
+
+.mainFancyImgDownTwo{
+    position: relative;
+    bottom: 270px;
+    left: 200px;
+    z-index: 2;
+}
+
+.bannerFancyImgOne > img{
+    width: 100px;
+    position: relative;
+}
+
+/* Next Section */
+.SecondBannerCont{
+    background-color: #F2F2F2;
+   
+
+    
+}
+.wordWrapper2Banner {
+    border: 2px solid white;
+    border-radius: 10px;
+    display: inline-block;
+    position: absolute;
+    z-index: 10;
+    margin-left: 308px;
+    top: -1rem;
+    background-color: white;
+    box-shadow: 0.1px 0.1px  black;
+    
+    
+}
+.wordWrapper2BannerCont{
+    z-index: 12;
+    position: relative;
+}
+
+.boxedInput{
+    margin-left: 200px;
+    padding-bottom: 30px;
+    width: 400px;
+    
+}
+
+.banner2ImgCon{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    
+}
+
+.banner2ImgCon2{
+    position: relative;
+    right: 250px;
+    
+    
+}
+
+.banner2ImgCon22{
+    position: relative;
+    top: 30px;
+}
+
+.banner2ImgCon222{
+   display: flex;
+   justify-content: flex-end;
+   position: relative;
+   left: 20px;
+}
+
+.wordAndImgSec2Cont{
+    display: flex;
+    gap: 3rem;
+    /* border: 2px solid black; */
+    padding-block:40px ;
+    padding-left: 150px;
+    position: relative;
+    z-index: 20;
+    top: -2rem;
+    
+    
+
+}
+
+.justImgSec2Cont{
+    display: flex;
+
+}
+
+.sec2JustImg1{
+    border: 5px solid white;
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+    box-shadow: 1px 1px 1px white;
+}
+
+.sec2JustImg11{
+    margin-bottom: 20px;
+     border: 5px solid white;
+     border-top-left-radius: 32px;
+     border-bottom-left-radius: 32px;
+     border-bottom-right-radius: 32px;
+     box-shadow: 0.1px 0.1px 0.1px 0.1px black;
+}
+
+.sec2JustImg111{
+   border: 5px solid white;
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+    border-bottom-right-radius: 32px;
+    box-shadow: 0.1px 0.1px 0.1px 0.1px black;
+}
+
+.sec2JustImg1111{
+ border: 5px solid white;
+  border-bottom-left-radius: 32px;
+     border-bottom-right-radius: 32px;
+     box-shadow: 0.1px 0.1px 0.1px white;
+}
+
+.bannerTwoOnlyWord{
+   
+/* border: 2px solid black; */
+}
+
+.wordAndIconSec2{
+    display: flex;
+    gap: 1rem;
+}
+
+.wordAndIconSec22{
+    display: flex;
+    gap: 1rem;
+    margin-top: 20px;
+}
+
+.wordSec2Icon{
+    display: inline-block;
+    border: 2px solid white;
+    width: 40px;
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 100%;
+    background-color: white;
+}
+.wordSec2IconBox1{
+    border: 1px solid gray;
+    padding: 10px;
+    background-color: rgb(224, 220, 220);
+    border-radius: 5px;
+}
+
+.wordSec2Icon1{
+    display: inline-block;
+    border: 2px solid white;
+    width: 40px;
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-radius: 100%;
+    background-color: white;
+}
+.wordSec2IconBox11{
+    border: 1px solid gray;
+    padding: 10px;
+    background-color: rgb(224, 220, 220);
+    border-radius: 5px;
+}
+
+.banner2AbtUs > h3{
+    display: inline-block;
+    color: white;
+    background-color: rgb(148, 46, 46);
+    padding-inline: 25px;
+    padding-block: 10px;
+    border-radius: 5px;
+    font-weight: 400;
+    font-family: sans-serif;
+    
+}
+
+.overAllThirdSecCont{
+    border: 2px solid black;
+    background-color: #FFFDF0;
+}
+
+.styledPizza{
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    bottom: 200px;
+    left: 20px;
+}
+
+.sec3HeadWord1{
+    text-align: center;
+}
+.sec3HeadWord11{
+    text-align: center;
+}
+.spcMenuSec3Cont{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr ;
+    padding-inline: 100px;
+    padding-block: 10px;
+    /* border: 2px solid red; */
+    gap: 16px;
+}
+
+.spcMenuSubContI {
+/* border: 2px solid blue; */
+background-color: red;
+color: white;
+border-radius: 10px;
+
+}
+
+.spcMenuSubContII{
+/* border: 2px solid blue; */
+background-color: #FAF9F6;
+border-radius: 10px;
+}
+
+.spcMenuSubContIII{
+/* border: 2px solid blue; */
+background-color: #FAF9F6;
+border-radius: 10px;
+
+}
+
+.spcMenuSubContIV{
+/* border: 2px solid blue; */
+background-color: #FAF9F6;
+border-radius: 10px;
+}
+
+.spcMenuSubContV{
+/* border: 2px solid blue; */
+background-color: #FAF9F6;
+border-radius: 10px;
+
+}
+
+.spcMenuSubContVI{
+/* border: 2px solid blue; */
+background-color: #FAF9F6;
+border-radius: 10px;
+
+}
+
+.spcMenuSubContVII{
+ /* border: 2px solid blue; */
+ background-color: #FAF9F6;
+border-radius: 10px;
+
+}
+
+.mainDesignSec3{
+    border: 2px solid green;
+    padding-inline: 100px;
+    background-color: #FAF9F6;
+    border-radius: 10px;
+}
+
+.subMainDesignSec3{
+    display: grid ;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 16px;
+
+}
+
+.iconTextCont1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.justIconSec3I {
+     display: flex;
+}
+.sec3IconTextBelow{
+    display: flex;
+    justify-content: space-between;
+}
+
+.iconTextCont2, .iconTextCont3, .iconTextCont4, .iconTextCont5, .iconTextCont6{
+    display: flex;
+    justify-content: space-between;
+}
+
+.sec3IconTextBelow2, .sec3IconTextBelow3, .sec3IconTextBelow4, .sec3IconTextBelow5, .sec3IconTextBelow6{
+    display: flex;
+    justify-content: space-between;
+}
+
+.subiconText1{
+    display: inline-block;
+    border: 1px solid black;
+    padding: 10px;
+    background-color: #cb4949;
+    color: white;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.subiconText2{
+    display: inline-block;
+    border: 1px solid black;
+    padding: 10px;
+    background-color: #da2525;
+    color: white;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+
+}
